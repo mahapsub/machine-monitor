@@ -11,10 +11,6 @@ let package = Package(
         .executable(
             name: "MachineMonitor",
             targets: ["MachineMonitor"]
-        ),
-        .executable(
-            name: "MenuBarManager",
-            targets: ["MenuBarManager"]
         )
     ],
     targets: [
@@ -25,10 +21,6 @@ let package = Package(
             name: "MachineMonitor",
             dependencies: ["MenuBarManagerCore"],
             path: "Sources/MenuBarManager"
-        ),
-        .executableTarget(
-            name: "MenuBarManager",
-            path: "Sources/MenuBarManagerUtility"
         ),
         .testTarget(
             name: "MenuBarManagerCoreTests",
